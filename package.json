@@ -1,7 +1,10 @@
 {
-  "name": "openai-gpt-image-mcp",
+  "name": "@iflow-mcp/openai-gpt-image-mcp",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "dist/index.js",
+  "bin": {
+    "openai-gpt-image-mcp": "dist/index.js"
+  },
   "license": "MIT",
   "devDependencies": {
     "@types/node": "^22.15.2",
